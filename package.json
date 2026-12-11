@@ -1,0 +1,20 @@
+{
+  "name": "kahraba-masr",
+  "version": "34.1.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup-admin": "node setup-admin.js",
+    "check": "node --check server.js && node --check setup-admin.js && node --check migrate-json-to-postgres.js",
+    "test": "node --test",
+    "migrate:postgres": "node migrate-json-to-postgres.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "description": "Kahraba Masr v34.1 with safer PostgreSQL migration verification",
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

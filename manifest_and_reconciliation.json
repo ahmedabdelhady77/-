@@ -1,0 +1,55 @@
+{
+  "system": "كهربا مصر",
+  "version": "v24.0",
+  "fx_rate_usd_to_egp": 50.5,
+  "releases": [
+    {
+      "title": "شرارة القاهرة",
+      "isrc": "EG-KMR-26-22001",
+      "upc": "859022220017",
+      "streams": 206700,
+      "matched_usd": 509.0,
+      "matched_egp": 25704.5,
+      "status": "matched"
+    },
+    {
+      "title": "موجة الإسكندرية الجديدة",
+      "isrc": "EG-KMR-26-22002",
+      "upc": "859022220024",
+      "streams": 215000,
+      "matched_usd": 141.0,
+      "matched_egp": 7120.5,
+      "status": "matched"
+    }
+  ],
+  "totals": {
+    "matched_releases": "2 / 2",
+    "total_streams": 421700,
+    "matched_gross_usd": 650.0,
+    "matched_gross_egp": 32825.0,
+    "dsr_discrepancy_usd": -18.25,
+    "dsr_discrepancy_egp": -921.625,
+    "net_after_discrepancy_usd": 631.75,
+    "net_after_discrepancy_egp": 31903.375
+  },
+  "partner_shares": [
+    {
+      "role": "كهربا مصر (إدارة وإنتاج)",
+      "share_percent": 55.0,
+      "gross_basis_usd": 357.5,
+      "gross_basis_egp": 18053.75
+    },
+    {
+      "role": "ملحن وموزع موسيقي",
+      "share_percent": 25.0,
+      "gross_basis_usd": 162.5,
+      "gross_basis_egp": 8206.25
+    },
+    {
+      "role": "كاتب الكلمات والأداء",
+      "share_percent": 20.0,
+      "gross_basis_usd": 130.0,
+      "gross_basis_egp": 6565.0
+    }
+  ]
+}

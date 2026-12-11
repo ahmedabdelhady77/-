@@ -1,0 +1,14 @@
+const crypto=require("crypto"),fs=require("fs"),path=require("path");
+const dir=path.resolve(process.env.DATA_DIR||path.join(__dirname,"data"));
+fs.mkdirSync(dir,{recursive:true});
+const username=process.env.ADMIN_USERNAME||"admin";
+const password=crypto.randomBytes(18).toString("base64url");
+const secret=crypto.randomBytes(48).toString("base64url");
+const envFile=path.join(__dirname,".env.generated");
+const contents=`ADMIN_USERNAME=${username}\nADMIN_PASSWORD=${password}\nJWT_SECRET=${secret}\nDATA_DIR=${dir}\n`;
+fs.writeFileSync(envFile,contents,{mode:0o600});
+console.log("تم إنشاء بيانات المدير محلياً.");
+console.log("اسم المستخدم: "+username);
+console.log("كلمة المرور: "+password);
+console.log("JWT_SECRET: "+secret);
+console.log("انسخ القيم إلى Environment Variables في الاستضافة. لا ترفع .env.generated إلى GitHub.");
